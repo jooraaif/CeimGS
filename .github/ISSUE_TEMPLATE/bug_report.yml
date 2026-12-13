@@ -1,0 +1,81 @@
+name: Bug report
+description: Report a reproducible problem or an original-game fidelity discrepancy.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        CeimGS v1.0 is the planned first release. Windows 10 x64 is the only officially supported platform.
+        Reports from other operating systems are welcome, but support is not guaranteed.
+        Do not attach original game media, extracted commercial resources, or personal information.
+  - type: input
+    id: version
+    attributes:
+      label: CeimGS version
+      description: Include the exact version or build identifier if available.
+      placeholder: v1.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and build
+      placeholder: Windows 10 x64, 22H2
+      description: Enter your actual operating system, including edition, architecture and build if known.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Gameplay
+        - Original fidelity
+        - Graphics
+        - Audio
+        - Controls
+        - Performance
+        - Asset Manager
+        - Crash or startup
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Round, location or screen
+      placeholder: Round 1A, near the waterfall
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the problem, including error messages if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include relevant settings, input method and whether it happens consistently.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: If applicable, describe what happens in the original Apple IIgs game.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional evidence
+      description: Attach screenshots, short videos or relevant diagnostic logs. Remove personal information and do not attach original game resources.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have checked for existing reports of this issue.
+          required: true

@@ -1,0 +1,29 @@
+# CeimGS C source formatting.
+# Baseline: clang-format 18 or newer; validate options before bulk use.
+# Keep source headers, evidence comments, include order and macro bodies intact.
+BasedOnStyle: LLVM
+Language: Cpp
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 110
+BreakBeforeBraces: Allman
+AllowShortBlocksOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+IndentCaseLabels: true
+PointerAlignment: Right
+DerivePointerAlignment: false
+SpaceBeforeParens: ControlStatements
+SpaceAfterCStyleCast: false
+SortIncludes: Never
+IncludeBlocks: Preserve
+ReflowComments: false
+FixNamespaceComments: false
+InsertBraces: false
+RemoveBracesLLVM: false
+QualifierAlignment: Leave
+SkipMacroDefinitionBody: true
+SeparateDefinitionBlocks: Always

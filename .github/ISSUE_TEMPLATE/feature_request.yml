@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest an improvement to CeimGS.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        CeimGS aims to preserve the original Apple IIgs gameplay while offering optional modern enhancements. Windows 10 x64 is the only officially supported platform.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested improvement
+      description: Describe the feature and why it would be useful.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed behavior
+      description: Explain how it should work and whether it should be optional to preserve original behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include relevant examples or screenshots, without commercial game resources or personal information.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have checked for existing requests.
+          required: true

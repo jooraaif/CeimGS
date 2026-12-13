@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="174" viewBox="0 0 760 174" role="img" aria-labelledby="title description">
+  <title id="title">CeimGS</title>
+  <desc id="description">An enhanced engine for Apple IIgs Rastan</desc>
+  <rect x="1" y="1" width="758" height="172" rx="12" fill="#202124" stroke="#48423a" stroke-width="2"/>
+  <path d="M56 23H704M56 151H704" stroke="#b98c43" stroke-opacity=".55"/>
+  <path d="M48 23l8-5 8 5-8 5zM696 23l8-5 8 5-8 5zM48 151l8-5 8 5-8 5zM696 151l8-5 8 5-8 5z" fill="#b98c43"/>
+  <text x="380" y="85" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="bold" text-anchor="middle" fill="#f3efe8"><tspan letter-spacing="9">Ceim</tspan><tspan dx="10" letter-spacing="2" fill="#b98c43">GS</tspan></text>
+  <text x="380" y="122" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#ddd8cf">An enhanced engine for Apple IIgs Rastan</text>
+</svg>

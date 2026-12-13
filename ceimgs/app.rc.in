@@ -1,0 +1,8 @@
+/*
+ CeimGS - Windows application resources
+
+ Bind the application icon to the native executable.
+ See LEGAL.md for copyright and licensing information.
+*/
+
+101 ICON "@CEIMGS_ICON_PATH@"

@@ -1,0 +1,84 @@
+# CeimGS — local build, installation and original-resource exclusions
+# Ignore rules are defense in depth, not permission to distribute tracked files.
+
+# Local builds, tests and IDE state
+/build/
+/build-*/
+/build_*/
+/out/
+/.vs/
+/.vscode/
+/.idea/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/Testing/Temporary/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+
+# Non-source / original commercial media
+*.bin
+*.rom
+*.2mg
+*.2img
+*.dsk
+*.po
+*.nib
+*.iso
+*.zip
+*.7z
+*.rar
+*.mp4
+/final_iigs/resources/
+/apple_iigs/resources/
+/final_iigs/packed_refs/
+/apple_iigs/packed_refs/
+/final_iigs/unpacked/
+/apple_iigs/unpacked/
+/assets/
+**/Original/
+**/__pycache__/
+*.pyc
+
+# Allow a flat game root for local extraction without exposing commercial files
+/RASTAN/
+/MAPS/
+/ICONS/
+/PRODOS
+/RASTAN.SYSTEM
+/RASTAN.PLAY
+/RASTAN.ICONS
+**/FINDER.DATA
+**/HIGHSCORES
+**/*.decoded
+
+# Historical source generations and rollback material
+**/superseded_*
+/final_iigs/superseded_legacy_tests_pre_cmake_archive/
+/apple_iigs/superseded_legacy_tests_pre_cmake_archive/
+/final_iigs/verification/
+/apple_iigs/verification/
+/final_iigs/notes/
+/apple_iigs/notes/
+**/*PRECOMMIT_CMAKE.txt
+**/*PRECOMMIT_ROLLBACK.zip
+
+# Per-installation Windows preferences (not source or commercial assets)
+RastanWin.ini
+RastanWin.ini.tmp
+
+# CeimGS.ico is the tracked, approved application artwork.
+
+CeimGS.ini
+CeimGS.ini.tmp
+
+# Machine-specific CMake preset overrides (including private resource paths)
+/CMakeUserPresets.json
+/CMakeSettings.json
+
+# Opt-in local diagnostic reports
+/CeimGS-*.txt
