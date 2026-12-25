@@ -20,6 +20,12 @@ The aim is to preserve the original game's technical and artistic heritage throu
 
 The original 65C816 game logic has been reconstructed in C11, with the Windows-specific services kept separate from the game engine. CeimGS runs directly on Windows rather than emulating the Apple IIgs. Original graphics, level data, music and sound resources are loaded from files prepared from the two original game disks.
 
+<div align="center">
+
+<img src="ceimgs-showcase.png" alt="CeimGS showcase — Rastan title screen, gameplay and story introduction" width="760">
+
+</div>
+
 ## Features
 
 The v1.0 private release candidate includes:
